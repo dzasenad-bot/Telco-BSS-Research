@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-11-15T21:28:15Z",
+  "week": "2026-W46",
+  "git_sha": "a594d2645cadbcadca17533b4d0627b140746da6",
+  "inputs": {
+    "competitors_csv": "05-data/competitors.csv",
+    "json_candidates": [
+      "04-pipelines/python/classify/output/competitor_items.json",
+      "04-pipelines/output/competitor_items.json",
+      "05-data/competitor/*.json"
+    ]
+  },
+  "counts": {
+    "competitors": 0,
+    "highlights": 0
+  }
+}
