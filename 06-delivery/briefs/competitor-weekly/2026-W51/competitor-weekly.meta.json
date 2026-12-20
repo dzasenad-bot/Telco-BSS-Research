@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T06:54:52Z",
+  "generated_at": "2026-12-20T20:26:50Z",
   "week": "2026-W51",
-  "git_sha": "50967467be3f19d051ab4acfa8c17c362d522905",
+  "git_sha": "a171350f2b501d7175b1c8054566a98e68ca6f5c",
   "inputs": {
     "competitors_csv": "05-data/competitors.csv",
     "json_candidates": [

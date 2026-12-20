@@ -1,7 +1,7 @@
 # Competitor Weekly — 2026-W51
 
-_Generated at: 2026-12-14T06:54:52Z UTC_
-_Build: 50967467be3f19d051ab4acfa8c17c362d522905_
+_Generated at: 2026-12-20T20:26:50Z UTC_
+_Build: a171350f2b501d7175b1c8054566a98e68ca6f5c_
 
 > Nema pronađenog `05-data/competitors.csv` — preskačem tabelu konkurenta.
 
